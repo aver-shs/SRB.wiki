@@ -1,4 +1,3 @@
 # Welcome to the SRB wiki!
-## Here, you can find an overview of the bot and the list of its commands.
-
+Here, you can find an overview of the bot and the list of its commands.
 Note: This is a WIP.
