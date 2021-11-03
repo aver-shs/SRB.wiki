@@ -1,4 +1,3 @@
-# Commands
 Here is a list of commands for the bot.
 
 ## help
